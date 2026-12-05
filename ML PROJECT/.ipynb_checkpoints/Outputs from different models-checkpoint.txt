@@ -1,0 +1,13 @@
+Model Outputs
+
+1.Decision Tree:
+    Mean: 5.040503383246949
+    Standard deviation: 1.046482494994577
+
+2.Linear Regression:
+    Mean: 4.477666664458024
+    Standard deviation: 0.9790696918573024
+
+3.RandomForest Regression:
+    Mean: 3.3331523513466363
+    Standard deviation: 0.6617306048869835
